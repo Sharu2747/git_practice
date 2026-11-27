@@ -76,5 +76,7 @@
 
 \- Undoing changes: Practised
 
+Practising git pull from GitHub.
+
 \- Next topics: Branches, Merge, Clone, Push, Pull, README and .gitignore
 
