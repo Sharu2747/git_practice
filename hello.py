@@ -5,4 +5,5 @@ print("Practising Git reset")
 
 # Practising Git push and pull
 
-# print("Hello from master branch")
+print("Hello from master branch")
+print("Hello from conflict branch")
