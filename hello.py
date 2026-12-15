@@ -5,4 +5,4 @@ print("Practising Git reset")
 
 # Practising Git push and pull
 
-# Learning Git branches 
+# print("Hello from conflict branch")
