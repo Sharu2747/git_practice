@@ -7,3 +7,6 @@ print("Practising Git reset")
 
 print("Hello from master branch")
 print("Hello from conflict branch")
+
+
+print("I am practising Git terminal workflow")
